@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi, I'm Anandu Bhaskar 👋
 
 ### 🔐 Cybersecurity Enthusiast | Computer Science Engineer
